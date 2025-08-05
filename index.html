@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English-Janala-A06</title>
+
+    <!-- google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+
+
+    <!-- link Css -->
+     <link rel="stylesheet" href="style/style.css">
+
+    <!-- daisy UI part -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font awesome icons -->
+    <script src="https://kit.fontawesome.com/4f0dad6b64.js" crossorigin="anonymous"></script>
+
+    <!-- Sweet Alert -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js" integrity="sha512-AA1Bzp5Q0K1KanKKmvN/4d3IRKVlv9PYgwFPvm32nPO6QS8yH1HO7LbgB1pgiOxPtfeg5zEn2ba64MUcqJx6CA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</head>
+<body>
+
+
+    <!-- header part -->
+    <header id="header-part-id" class="poppins-regular-main bg-white fixed top-0 w-full z-10 hidden">
+        <nav class="mx-3 py-2">
+            <div class="flex justify-between py-3 px-7">
+                <!-- left part -->
+                <div class="pt-3">
+                    <h2 class="flex justify-center items-center gap-2 text-2xl"><span class="font-bold">English</span> <img src="assets/logo.png" alt=""> <span class="tiro-bangla-regular text-3xl">জানালা</span></h2>
+
+                </div>
+
+                <!-- right part -->
+                <div class="flex justify-center items-center gap-2">
+                    <a href="#question-answer">
+                        <buttton class="border border-2 border-blue-800 rounded-md px-5 py-3 text-blue-800 text-xl hover:bg-blue-800 hover:text-white"><i class="fa-solid fa-circle-question"></i>  FAQ</buttton>
+                    </a>
+
+
+                    <a href="#Vocabularies-section">
+                        <buttton class="border border-2 border-blue-800 rounded-md px-5 py-3 text-blue-800 text-xl hover:bg-blue-800 hover:text-white"><i class="fa-solid fa-book-open"></i>  Learn</buttton>
+                    </a>
+                 
+                    <buttton id="logOut-btn" class="border border-2 border-blue-800 rounded-md px-5 py-3 text-blue-800 text-xl hover:bg-blue-800 hover:text-white"><i class="fa-solid fa-arrow-right-from-bracket"></i>  Logout</buttton>
+                </div>
+            </div>
+        </nav>
+
+        <!-- border line -->
+         <div class="border-b-2 text-[#C6BDBD]"></div>
+
+    </header>
+
+    <!-- main body -->
+    <main class="z-0">
+
+        <!-- banner section -->
+        <section id="banner-part" class="mx-5 my-8">
+            <div class="flex px-7 py-7">
+                <!-- title and paragraph part -->
+                <div class="space-y-4 w-2/3 pt-40 pb-44">
+                    <!-- title -->
+                    <div class="text-4xl font-bold text-cyan-400">English <span class="text-black">is Easy!!</span></div>
+
+                    <!-- description -->
+                    <div class="hind-siliguri-regular">
+                        <p class="text-xl font-medium text-[#18181B]">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা<br>আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে<br>যাবে অন্য একটি Level এ</p>
+                    </div>
+
+                    <!-- input field -->
+                    <div class="space-y-3">
+                        <div>
+                            <input id="input-name" class="border border-[#C6BDBD] rounded pl-3 pr-10 py-2" type="text" placeholder="Enter Your Name">
+                        </div>
+                        <div>
+                            <input id="input-password" class="border border-[#C6BDBD] rounded pl-3 pr-10 py-2" type="password" name="" placeholder="Enter login code">
+                        </div>
+                        <div>
+                            <button id="getStarted-btn" class="font-semibold text-xs text-white bg-[#422AD5] px-5 py-2 rounded">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- image part -->
+                <div class="w-1/3 h-full pt-20 pr-10 pb-14">
+                    <img class="w-full " src="assets/hero-student.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- Let's Learn Vocabularies section -->
+        <section id="Vocabularies-section" class="hidden pt-20">
+
+            <!-- heading div -->
+            <div class="text-center mt-10">
+                <h1 class="text-4xl font-bold text-cyan-400">Let's <span class="text-black"> Learn Vocabularies</span></h1>
+            </div>
+
+            <!-- button div -->
+            <div id="btn-container" class="flex justify-center mt-8 py-10 gap-5">
+                
+            </div>
+
+            <!-- card box div -->
+            <div id="card-container" class="hind-siliguri-regular bg-[#18181B10] mx-10 rounded-md">
+
+                <!-- default display div -->
+                 <div id="default-card" class="text-center py-16">
+                    <div class="mb-3">
+                        <p class="text-xs text-[#79716B]">আপনি এখনো কোন Lesson Select করেন নি</p>
+                    </div>
+                    <div>
+                        <h2 class="font-medium text-3xl text-[#292524]">একটি Lesson Select করুন।</h2>
+                    </div>
+                 </div>
+
+                <!-- click btn div -->
+                <div id="lesson-btn-container" class="grid grid-cols-3 hidden">
+
+                    
+                </div>
+
+                
+
+            </div>
+            
+        </section>
+
+        <!-- loader section -->
+        <section id="loader" class="flex justify-center hidden">
+            <span class="loading loading-dots loading-lg"></span>
+        </section>
+
+        <!-- modal section -->
+        <section id="modal-section">
+            <!-- Open the modal using ID.showModal() method -->
+            
+            <dialog id="card_modal_details" class="modal">
+                <div class="modal-box">
+
+                    <!-- info modal div -->
+                    <div id="modal-div-details">
+
+                    </div>
+
+
+                    <!-- model closing button -->
+                    <form method="dialog">
+                        <!-- if there is a button in form, it will close the modal -->
+                        <button class="btn mt-5 py-2 px-8 rounded-md text-white bg-[#422AD5]">Complete Learning</button>
+                    </form>
+                
+                    
+                </div>
+
+
+            </dialog>
+
+            <!-- modal section end here -->
+        </section>
+
+
+        <!--Question And Answer section  -->
+        <section id="question-answer" class="mx-5 py-24 space-y-10 hidden">
+
+            <!-- question title -->
+            <div class="text-center">
+                <h1 class="text-4xl font-bold text-cyan-400">Frequently<span class="text-black"> Asked Questions</span></h1>
+            </div>
+
+            <!-- main question answer part -->
+            <div class="px-7 py-7 space-y-4">
+
+                <!-- question-1 -->
+                <div class="collapse collapse-plus bg-[#18181B10] border border-base-300">
+                    <input type="radio" name="my-accordion-3" checked="checked" />
+                    <div class="collapse-title font-semibold">What is the difference between var, let, and const?</div>
+                    <div class="collapse-content text-sm">Answer: There are three ways to declare variables in JavaScript. these are var, let and const. Var is the main keyword for declaring variable in Js and it can be update. let variable can be reassigned and it's only accesible in the block where it's declare. const variable can not be reassigned if once it's assigned.</div>
+                </div>
+
+                <!-- question-2 -->
+                <div class="collapse collapse-plus bg-[#18181B10] border border-base-300">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title font-semibold">what is the difference between map(), forEach(), and filter()?</div>
+                    <div class="collapse-content text-sm">Answer: map() receives a function as a parametar and return a new array without changing the main array.The return value is an Array. forEach() receives a function as a argument and it does not return anything. It does not change the main array and the return value is undefined. filter() receives a function as a parametar and apply a conditon. If condition is okay it's gives a new array with those passing condition.It will return an empty array if condition is not passed.</div>
+                </div>
+
+                <!-- question-3 -->
+                <div class="collapse collapse-plus bg-[#18181B10] border border-base-300">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title font-semibold">What are arrow functions, and how they are different from regular functions?</div>
+                    <div class="collapse-content text-sm">Answer: Arrow function is a shorter syntax for writing function than regular function especially in small case or those function can be written in one line.For single line arrow function there is no need to return something. On the other hand in regular function we need to return if we want the result.Arrow function syntex is more easier than regular function.</div>
+                </div>
+
+                <!-- question-4 -->
+                <div class="collapse collapse-plus bg-[#18181B10] border border-base-300">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title font-semibold">How do JavaScript Promises work?</div>
+                    <div class="collapse-content text-sm">Answer: The promise was created to replace the use of callback function in certain situations. promise is similar like callback in some case. if we pass parametar through it and the parametar is correct or true then it gives resolve promise and then() function is being called. On the  other hand if parametar is incorrect or false then it gives reject promise and catch() function is being called.</div>
+                </div>
+
+                <!-- question-5 -->
+                <div class="collapse collapse-plus bg-[#18181B10] border border-base-300">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title font-semibold">How does closures work in JavaScript?</div>
+                    <div class="collapse-content text-sm">Answer: Closures help a function access to it's outer scope. Think there is a function inside another function and the parent function work is done. Though parent function work is done the child function can access the variables of parent function with the help of scope chain. And the child function can use those variable.This how Closures work. </div>
+                </div>
+
+
+                <!-- main question div end here -->
+            </div>
+
+            <!-- question section end here -->
+        </section>
+
+
+    </main>
+
+    <!-- footer part -->
+    <footer>
+        <!-- footer border -->
+         <div class="border-t-2 text-[#FFEBEB]"></div>
+
+        <section class="mx-3 my-20">
+            <div class="poppins-regular-main flex justify-between pb-0 px-12">
+                <div class="space-y-3">
+                    <div>
+                        <h2 class="flex gap-2 text-2xl"><span class="font-bold">English</span> <img src="assets/logo.png" alt=""> <span class="tiro-bangla-regular text-3xl">জানালা</span></h2>
+                    </div>
+
+                    <div class="hind-siliguri-regular">
+                        <h3>ইংরেজি শিখুন সহজে</h3>
+                    </div>
+                    <div class="hind-siliguri-regular">
+                        <p class="text-[#000000] text-sm">Providing ED-Tech Applications since 2025</p>
+                    </div>
+                </div>
+                <!--social icon part -->
+
+                <div class="pt-12 space-y-2">
+                    <p class="font-semibold text-[#C6BDBD] text-lg">Follow us</p>
+                    <div class="space-x-2">
+                        <a href="https://web.facebook.com/?_rdc=1&_rdr#" target="_blank"><i class="fa-brands fa-facebook text-3xl"></i></a>
+                        
+                        <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-youtube text-3xl"></i></a>
+                        
+                       <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram text-3xl"></i></a>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+
+    <!-- script part -->
+     <script src="js/api.js"></script>
+     <script src="js/function.js"></script>
+</body>
+</html>
